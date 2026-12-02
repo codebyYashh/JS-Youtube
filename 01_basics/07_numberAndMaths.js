@@ -26,9 +26,10 @@ Total kitne meaningful digits chahiye.
 console.log(balance.toString().length);  // converted to string
 
 const hundreds = 1000000
-console.log(hundreds.toLocaleString())  // default system is US standards
+console.log(hundreds.toLocaleString())  
 console.log(hundreds.toLocaleString('en-IN'))  // in indian standards
-
+// JavaScript mein toLocaleString() ek built-in method hai jo kisi Number, Date, ya Array ko kisi specific desh (region) aur bhasha (language) ke format ke hisaab se ek readable string mein convert karta hai.
+// Default System Format: Agar aap koi argument nahi dete, toh yeh aapke computer ya browser ki default language ke hisaab se format karta hai.
 
 
 // ++++++++++++++++++ Maths ++++++++++++++++++++

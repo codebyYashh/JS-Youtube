@@ -24,9 +24,8 @@ const myfunc = function(){
     console.log("Hello world");
 }
 
-// typeof bigint gives undefined 
+console.log(typeof myfunc)
 // typeof function gives function , also known as object function
-
 
 
 // Stack(for primitives) and heap(for non primitives) 
