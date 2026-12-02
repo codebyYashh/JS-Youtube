@@ -1,3 +1,14 @@
+// javascript is a sequentially run languages means usually events run in a sequential manner 
+
+// Difference between onclick and addEventListener("click") 
+// Feature	                onclick	                addEventListener
+// Syntax	                Property	            Method
+// Multiple handlers	    No (same property)	    Yes
+// Remove event	            onclick = null	        removeEventListener()
+// Event options	        Limited	                Supports capture, once passive
+// Flexibility	            Less	                More
+
+
 // document.getElementById("owl").onclick = function(){
 //     alert("owl clicked")
 
@@ -6,8 +17,8 @@
 // document.getElementById("owl").addEventListener("click",function(){
 //     alert("owl clicked again")
 // }, false)   // this false value is a default value so even if we dont write it it meant same only
-// attachEvent()
-// jQuery - on
+// attachEvent()  // used in earlier time
+// jQuery - a framework in which "on" was used to listen the event
 
 
 // document.getElementById("images").addEventListener("click",function(e){  // this e is event object
@@ -15,7 +26,7 @@
 
 // }, false) 
 
-// what we need to study : type , timestamp , defaultPrevented 
+// what we need to study : type , timestamp , preventdefault
 // target, toElement , srcElement , currentTarget 
 // clientX , clientY, screenX , screenY 
 // altkey , ctrlkey, shiftkey , keyCode
@@ -59,7 +70,7 @@ document.getElementById("google").addEventListener("click", function(e){
 
 document.querySelector("#images").addEventListener("click", function(e){
     console.log(e.target.parentNode);
-    if(e.target.tagName === "IMG"){
+    if(e.target.tagName === "IMG"){  // tagname like IMG , LI , UL , etc
         console.log(e.target.id);
         let remove = e.target.parentNode
         remove.remove()
